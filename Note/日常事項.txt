@@ -13,6 +13,7 @@ https://ebank.taipeifubon.com.tw/B2C/common/Index.faces?富邦銀行
 https://ecare.fetnet.net/DigService/payController/payPage
 
 2.湯泉美景自報度數(用戶號碼:4078222)
+https://www.shinshingas.com.tw/Customer_Service/gas_degree/consumer_diyMenu/
 
 # 五月繳稅(財政部電子申報繳稅服務網)
 > 使用手機，先到報稅網站 > 中間略...後面選擇電子支付，選土銀行動銀行
